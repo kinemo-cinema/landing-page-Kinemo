@@ -532,7 +532,7 @@ body {
 
 .team-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 24px;
 }
 
@@ -903,4 +903,28 @@ body {
 
 .footer-link:hover {
     color: var(--text-white);
+}
+
+.plan-action { margin-top: auto; }
+.pricing-card .features-list { margin-bottom: 24px; }
+.pricing-notice { color: var(--text-muted); font-size: .85rem; margin-top: 24px; }
+.team-card { min-width: 0; padding: 28px 12px; }
+.get-started-desc { color: var(--text-muted); margin: 0 auto 20px; max-width: 650px; }
+@media (max-width: 1000px) {
+    .team-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .platform-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 650px) {
+    html { zoom: 1; }
+    .navbar { height: auto; padding: 12px 0; }
+    .nav-container, .nav-right-group { flex-wrap: wrap; gap: 12px; }
+    .nav-menu { flex-wrap: wrap; gap: 12px; }
+    .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .hero-title { font-size: 2.2rem; }
+    .hero-actions { flex-wrap: wrap; }
+    .section { padding: 60px 0; }
+    .pricing-grid { grid-template-columns: 1fr; gap: 30px; }
+    .subscription-banner-card { padding: 32px 20px; }
+    .footer-container, .footer-left { flex-wrap: wrap; gap: 12px; }
+    .rooms-grid { grid-template-columns: repeat(2, 1fr); }
 }

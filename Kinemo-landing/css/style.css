@@ -928,3 +928,29 @@ body {
     .footer-container, .footer-left { flex-wrap: wrap; gap: 12px; }
     .rooms-grid { grid-template-columns: repeat(2, 1fr); }
 }
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.team-grid .team-card {
+    flex: 0 0 calc((100% - 48px) / 3);
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    .team-grid .team-card {
+        flex: 0 0 calc((100% - 24px) / 2);
+    }
+}
+
+@media (max-width: 480px) {
+    .team-grid .team-card {
+        flex: 0 0 100%;
+    }
+}
